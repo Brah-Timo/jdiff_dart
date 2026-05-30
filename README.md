@@ -11,6 +11,10 @@
 > Send only what changed — not the entire document.  
 > Save up to **99% bandwidth** when updating large JSON objects.
 
+
+<img width="1376" height="768" alt="image" src="https://github.com/user-attachments/assets/36bc89db-8343-4083-b293-1110d9704547" />
+
+
 ---
 
 ## Features
